@@ -20,5 +20,5 @@ This is 100% my own hardware and my own network — built for learning cybersecu
 
 📩 DM me "ESP32" for the full build breakdown
 
-Would you wear a DIY smartwatch? Drop a ⚡ in the comments 👇
+
 
